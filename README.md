@@ -13,8 +13,8 @@ Sistema de Notificação em Python (SOLID)
 
 O sistema permite enviar mensagens por diferentes meios (Email, SMS, etc.) sem precisar alterar o código principal, apenas adicionando novas classes.
 Objetivo é apenas entender 
-- Abstração
-- Polimorfismo
-- Organização de código
-- Boas práticas de POO (Programação Orientada a Objetos)
+Abstração
+Polimorfismo
+Organização de código
+Boas práticas de POO (Programação Orientada a Objetos)
 
